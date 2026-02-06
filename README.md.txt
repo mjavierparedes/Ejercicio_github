@@ -24,5 +24,3 @@ git status
 Muestra el estado del repositorio.
 Ejemplo:
 git status
-
-Este archivo es parte de una actividad del bootcamp.
